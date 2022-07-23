@@ -1,4 +1,14 @@
 Welcome to the mystore-api-dev wiki!
 这个文档将用于记录在开发中的一些心得体会和经验教训，以及一些笔记。
+
 部分笔记发布在了issue中，但是后面不会把它们专门迁移到wiki里了
 
+* 为了方便项目的维护，在相对重要的数据表中需要加上时间戳
+
+* 在写ResponseCode时，使用@Getter标注是Spring框架的做法，更加Spring的做法是通过一个静态文件进行配置让其注入，这是更加SpringBoot方式的开发
+
+* 在接收传入的参数时，参数前面不写@RequestParam时就没有把他当做请求参数处理，传没传入都不会被检测
+
+* 使用全局异常来解决当参数不足之后的返回前端的报错码，将其封装为前端可以看懂的信息（AOP的经典使用场景之一，切入类中进行操作）
+
+* @Service("userService") 括号中的userService让spring在创建一个名为userService的对象时效率更高
