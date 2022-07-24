@@ -12,3 +12,7 @@ Welcome to the mystore-api-dev wiki!
 * 使用全局异常来解决当参数不足之后的返回前端的报错码，将其封装为前端可以看懂的信息（AOP的经典使用场景之一，切入类中进行操作）
 
 * @Service("userService") 括号中的userService让spring在创建一个名为userService的对象时效率更高
+
+* 参数使用@RequestBody时，只能使用JSON传递参数
+
+* 针对md5可能被暴力破解，一般的方法是给数据加salt，使其不能被正常还原，spring的SpringSecurity可以直接使用加salt的方法
