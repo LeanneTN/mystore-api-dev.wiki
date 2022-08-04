@@ -16,3 +16,5 @@ Welcome to the mystore-api-dev wiki!
 * 参数使用@RequestBody时，只能使用JSON传递参数
 
 * 针对md5可能被暴力破解，一般的方法是给数据加salt，使其不能被正常还原，spring的SpringSecurity可以直接使用加salt的方法
+
+* 图片如何存储并显示：在数据库中存的图片都是字符串，同时还要再加上一个图片的服务器地址，前端拿到后可以进行图片的处理
