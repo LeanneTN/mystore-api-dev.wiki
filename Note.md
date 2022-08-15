@@ -18,3 +18,5 @@ Welcome to the mystore-api-dev wiki!
 * 针对md5可能被暴力破解，一般的方法是给数据加salt，使其不能被正常还原，spring的SpringSecurity可以直接使用加salt的方法
 
 * 图片如何存储并显示：在数据库中存的图片都是字符串，同时还要再加上一个图片的服务器地址，前端拿到后可以进行图片的处理
+
+* 在前后端分离项目中，前端和后端之间不是以长连接的形式进行通信，只是在客户端和后端中都存了session的id，在构建addressService里的delete方法时，如果只验证addressId而不顾userId，则会让一个用户登录进去之后可以删除其他用户的地址（横向越权的问题）
